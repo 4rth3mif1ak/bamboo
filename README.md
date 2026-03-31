@@ -1,2 +1,2 @@
 # bamboo
-Mad Libs i learned to do with Pyhon
+I just put here some projets i learned to do :)
